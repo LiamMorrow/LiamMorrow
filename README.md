@@ -7,8 +7,8 @@ I'm Liam, some things about me:
 
 <a href="https://github.com/LiamMorrow">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=LiamMorrow&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=aura_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=LiamMorrow&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_green">
-    <img alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=LiamMorrow&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_green">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats.liam-morrow.com/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats.liam-morrow.com/light.svg">
+    <img alt="GitHub Stats" src="https://github-stats.liam-morrow.com/light.svg">
   </picture>
 </a>
